@@ -8,4 +8,9 @@ https://a.aliexpress.com/_A9UtWN
 
 438
 
+32,51 руб.  3%OFF | ULN2003 Драйвер шагового двигателя, плата модуля для Arduino AVR SMD Bule Green Board
+https://a.aliexpress.com/_AD9KLF
+
+32.51
+
 
