@@ -23,3 +23,12 @@ https://a.aliexpress.com/_9GHFid
 
 122.59
 
+257,37 руб. | Помпа-дозатор для жидкости, 12 В постоянного тока
+https://a.aliexpress.com/_9wiGXj
+
+638 * 2
+
+189,64 руб. | Датчик для определения PH жидкости, плата управления для Arduino
+https://a.aliexpress.com/_AeqJkp
+
+932
