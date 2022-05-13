@@ -13,6 +13,11 @@ https://a.aliexpress.com/_AD9KLF
 
 32.51
 
+70,44 руб.  4%OFF | Умная электроника 0-24 В верхняя кнопка Mosfet IRF520 драйвер MOS модуль для MCU ARM Raspberry Pi для arduino DIY Kit
+https://a.aliexpress.com/_Asj0wp
+
+2*70.44
+
 116,50 руб.  19%OFF | Матричный переключатель 3*4 4*4, модуль матрицы клавиатуры с клавишами из АБС-пластика, 4x4 3x4 12 16 клавиш, мембранный переключатель, Комплект «сделай сам» для Arduino
 https://a.aliexpress.com/_9GHFid
 
